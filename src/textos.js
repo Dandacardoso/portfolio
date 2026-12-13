@@ -80,8 +80,8 @@ export const EN = {
   'estudos.loginNome': 'Creative login',
   'estudos.login': 'A creative login screen in HTML and CSS',
   'estudos.dnc': 'My first landing page, from the Escola DNC basic module',
-  'estudos.desafioNome': 'Challenge 01',
-  'estudos.desafio': 'Landing page with JavaScript interactions',
+  'estudos.desafioNome': 'Architecture',
+  'estudos.desafio': 'First Escola DNC challenge: a landing page for an architecture studio',
 
   'sobre.rotulo': '02 / About me',
   'sobre.titulo1': 'From admin work',

@@ -1,0 +1,54 @@
+.astro {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 55;
+  pointer-events: none;
+  will-change: transform;
+  filter: drop-shadow(0 10px 16px rgba(6, 4, 20, 0.55));
+}
+.astro__corpo { position: relative; width: 64px; height: 78px; }
+.astro__corpo > i { position: absolute; }
+.astro__pack { top: 40px; left: 9px; width: 46px; height: 30px; border-radius: 16px; background: #6b6a80; }
+.astro__braco-e,
+.astro__braco-d { top: 44px; width: 14px; height: 26px; border-radius: 9px; background: #eeeef5; }
+.astro__braco-e { left: 1px; rotate: 16deg; }
+.astro__braco-d { right: 1px; rotate: -18deg; transform-origin: top center; }
+.astro__braco-d.acenando { animation: aceno 0.45s ease-in-out infinite; }
+@keyframes aceno { 50% { rotate: -72deg; } }
+.astro__perna-e,
+.astro__perna-d { bottom: 0; width: 14px; height: 20px; border-radius: 8px; background: #eeeef5; }
+.astro__perna-e { left: 16px; }
+.astro__perna-d { right: 16px; }
+.astro__tronco { top: 40px; left: 14px; width: 36px; height: 32px; border-radius: 15px; background: linear-gradient(160deg, #fbfbff, #d2d1de); }
+.astro__peito { top: 50px; left: 26px; width: 12px; height: 8px; border-radius: 4px; background: linear-gradient(var(--ciano), var(--acento-texto)); }
+.astro__capacete { top: 0; left: 8px; width: 48px; height: 48px; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #fff, #d0cfdc); }
+.astro__visor {
+  top: 11px;
+  left: 15px;
+  width: 34px;
+  height: 28px;
+  border-radius: 15px;
+  background: radial-gradient(circle at 65% 32%, #2f5f86, #0d0c1c 72%);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.6);
+}
+.astro__brilho { top: 15px; left: 20px; width: 10px; height: 8px; border-radius: 50%; background: rgba(94, 231, 255, 0.85); filter: blur(1px); }
+.astro__balao {
+  position: absolute;
+  top: -34px;
+  left: 50%;
+  translate: -50% 0;
+  padding: 5px 10px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--ciano), var(--acento-texto));
+  font: 700 12px / 1.2 var(--sans);
+  color: #0c0a15;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.25s, translate 0.25s;
+}
+.astro__balao.visivel { opacity: 1; translate: -50% -4px; }
+
+@media (max-width: 760px) {
+  .astro { scale: 0.8; }
+}

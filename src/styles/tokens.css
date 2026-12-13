@@ -1,0 +1,84 @@
+:root {
+  --pagina: #0c0a15;
+  --texto: #f1eefb;
+  --branco: #fff;
+  --texto-2: #b3adc7;
+  --texto-3: #7d7795;
+  --fio: rgba(255, 255, 255, 0.09);
+  --fio-forte: rgba(255, 255, 255, 0.16);
+
+  --acento: #7c5cff;
+  --acento-forte: #9479ff;
+  --acento-texto: #a970ff;
+  --acento-sombra: rgba(124, 92, 255, 0.45);
+  --ciano: #5ee7ff;
+  --titulo-topo: #a970ff;
+  --titulo-meio: #6a45e0;
+  --titulo-pe: #1d1450;
+  --card-topo: #4b2fb8;
+  --card-pe: #1a1046;
+
+  --cartao: #13111d;
+  --cartao-borda: rgba(255, 255, 255, 0.1);
+
+  /* ferramenta dos agentes */
+  --sel: #5ee7ff;
+  --sel-etiqueta: #19b5d6;
+  --marcador: rgba(160, 152, 190, 0.2);
+  --marcador-grande: rgba(160, 152, 190, 0.05);
+  --marcador-quadro: rgba(130, 122, 160, 0.025);
+
+  --display: 'Anton', 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
+  --mao: 'Caveat Variable', 'Segoe Script', cursive;
+  --sans: 'Manrope Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* hero: 1 = 1px num quadro de 1440x900, cabe inteiro na primeira tela */
+  --u: max(100vw / 1440 * 0.8, min(100vw / 1440, 100svh / 900));
+  --margem: calc(56 * var(--u));
+
+  /* resto do site: 1px a partir de 1280 de largura, só encolhe */
+  --su: min(1px, 100vw / 1280);
+  --s-h2: calc(64 * var(--su));
+  --s-h2-grot: calc(48 * var(--su));
+  --s-fecho: calc(80 * var(--su));
+  --s-h3: calc(22 * var(--su));
+  --s-corpo: calc(18 * var(--su));
+  --s-pequeno: calc(15 * var(--su));
+  --s-rotulo: 13px;
+  --s-numero: calc(44 * var(--su));
+  --s-folga: calc(120 * var(--su));
+  --s-titulo-conteudo: calc(48 * var(--su));
+  --s-largura: 1280px;
+  --s-margem: calc(48 * var(--su));
+
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-troca: cubic-bezier(0.77, 0, 0.175, 1);
+  --t-micro: 0.16s;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --u: calc(100vw / 390);
+    --margem: 20px;
+    --su: min(1px, 100vw / 390);
+    --s-h2: calc(40 * var(--su));
+    --s-h2-grot: calc(32 * var(--su));
+    --s-fecho: calc(46 * var(--su));
+    --s-h3: calc(20 * var(--su));
+    --s-corpo: calc(16 * var(--su));
+    --s-pequeno: calc(15 * var(--su));
+    --s-rotulo: 12px;
+    --s-numero: calc(32 * var(--su));
+    --s-folga: calc(88 * var(--su));
+    --s-titulo-conteudo: calc(32 * var(--su));
+    --s-margem: 20px;
+  }
+}
+
+/* ?reel: baixa o branco das letras para gravar a tela com o celular */
+html.reel {
+  --texto: rgb(calc(241 * var(--reel)) calc(238 * var(--reel)) calc(251 * var(--reel)));
+  --branco: rgb(calc(255 * var(--reel)) calc(255 * var(--reel)) calc(255 * var(--reel)));
+  scrollbar-width: none;
+}
+html.reel::-webkit-scrollbar { display: none; }

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dandara Cardoso · Desenvolvedora full-stack</title>
+    <meta name="description" content="Portfólio de Dandara Cardoso, desenvolvedora full-stack em formação: projetos, habilidades, experiência e contato." />
+    <meta name="theme-color" content="#0c0a15" />
+    <link rel="canonical" href="https://devdandara.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://devdandara.com/" />
+    <meta property="og:title" content="Dandara Cardoso · Desenvolvedora full-stack" />
+    <meta property="og:description" content="Projetos, habilidades, experiência e contato de Dandara Cardoso, desenvolvedora full-stack em formação." />
+    <meta property="og:image" content="https://devdandara.com/assets/foto-perfil.png" />
+    <meta property="og:image:alt" content="Foto de Dandara Cardoso" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dandara Cardoso · Desenvolvedora full-stack" />
+    <meta name="twitter:image" content="https://devdandara.com/assets/foto-perfil.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>html { background: #0c0a15; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
+    <noscript><style>body { visibility: visible !important; animation: none; }</style></noscript>
+    <link rel="preload" as="image" href="/img/dandara.webp" fetchpriority="high" />
+    <script>
+      (function () {
+        var r = new URLSearchParams(location.search).get('reel');
+        if (r === null) return;
+        var k = Math.min(1, Math.max(0.5, parseFloat(r) || 0.82));
+        document.documentElement.classList.add('reel');
+        document.documentElement.style.setProperty('--reel', k);
+      })();
+    </script>
+    <script>
+      // "monta": os agentes montam a página na frente de quem visita; "pronto": ela já abre montada.
+      // SEM_AGENTES = true desliga o efeito de vez.
+      (function () {
+        var SEM_AGENTES = false;
+        var r = document.documentElement;
+        var trocouIdioma = false;
+        try {
+          if (localStorage.getItem('idioma') === 'en') r.lang = 'en';
+          trocouIdioma = sessionStorage.getItem('pronto') === '1';
+          sessionStorage.removeItem('pronto');
+        } catch (e) {}
+        var pronto = SEM_AGENTES || trocouIdioma || /[?&]pronto\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        r.classList.add('js', pronto ? 'pronto' : 'monta');
+        if (SEM_AGENTES) r.classList.add('sem-agentes');
+        if (matchMedia('(hover: none)').matches) r.classList.add('toque');
+        if (!pronto) setTimeout(function () { if (!window.__enxame) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- @secao icones -->
+    <!-- @secao nav -->
+    <main>
+      <!-- @secao hero -->
+      <!-- @secao projetos -->
+      <!-- @secao sobre -->
+      <!-- @secao trajetoria -->
+      <!-- @secao contato -->
+    </main>
+    <!-- @secao barra -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

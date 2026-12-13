@@ -63,6 +63,8 @@
 
 .nav__dir { justify-self: end; display: flex; align-items: center; gap: 28px; }
 .nav__idioma {
+  display: inline-grid;
+  place-items: center;
   min-width: 44px;
   min-height: 36px;
   padding: 0 10px;

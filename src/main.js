@@ -15,14 +15,14 @@ import './sections/barra.css';
 import './styles/astronauta.css';
 import './estilo.js';
 
-import { traduz } from './i18n.js';
+import { idiomas } from './i18n.js';
 import { nav } from './motion/nav.js';
 import { barra } from './motion/barra.js';
 import { enxame } from './motion/enxame.js';
 import { interface_ } from './motion/interface.js';
 import { astronauta } from './motion/astronauta.js';
 
-traduz();
+idiomas();
 nav();
 interface_();
 enxame(barra());

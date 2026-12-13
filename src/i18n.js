@@ -71,7 +71,7 @@ const EN = {
   'proj.aicare.desc': 'Website for aiCare, an Apple products and support company for people and businesses. Apple product showcase, separate areas for individuals and companies, Portuguese, English and Spanish versions, 3D iPhone and laptop animations and a login page for staff and clients.',
   'proj.aicare.tec': 'HTML · CSS · JavaScript · CSS and JS animations · three languages',
   'proj.neura.selo': 'In progress',
-  'proj.neura.alt': 'Neuro, the NEURA mascot, in several expressions',
+  'proj.neura.alt': 'NEURA sign-in screen, with the Neuro mascot and the headline Your second brain',
   'proj.neura.meta': 'Web platform / 2026',
   'proj.neura.desc': 'A personal study and IT career platform with Neuro, its mascot. It organizes routine, goals, exams and tasks, and plans the study week inside free time slots, respecting time limits and deadlines. Invite-only accounts with per-user data isolation.',
   'proj.neura.nota': 'Invite-only · private code',

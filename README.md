@@ -1,6 +1,6 @@
 # devdandara.com
 
-Meu portfólio: projetos, skills, trajetória e contato, em português e inglês.
+Meu portfólio: projetos, skills, trajetória e contato, em português (`/`) e inglês (`/en/`).
 
 Quando a página abre, um bando de cursores coloridos monta cada bloco na sua frente, como se fosse um editor com várias pessoas trabalhando ao mesmo tempo. Quem prefere menos movimento (`prefers-reduced-motion`) recebe a página já pronta.
 
@@ -19,12 +19,12 @@ Quando a página abre, um bando de cursores coloridos monta cada bloco na sua fr
 index.html            esqueleto da página
 src/sections/         uma seção por arquivo (HTML + CSS)
 src/motion/           animação dos cursores, astronauta e interações
-src/i18n.js           textos em inglês e o botão PT/EN
+src/textos.js         textos em inglês, usados para gerar a página /en/
 src/styles/           cores, fontes e peças em comum
-public/               fotos, prints dos projetos e currículo
+public/               fotos, prints dos projetos, currículo, robots.txt, sitemap.xml e 404
 ```
 
-O `vite.config.js` troca cada `<!-- @secao nome -->` do `index.html` pelo arquivo `src/sections/nome.html`.
+O `vite.config.js` troca cada `<!-- @secao nome -->` do `index.html` pelo arquivo `src/sections/nome.html` e, no build, gera a `dist/en/index.html` já traduzida, com `canonical` e `hreflang` nas duas versões.
 
 ## Rodar no computador
 

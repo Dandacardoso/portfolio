@@ -75,7 +75,7 @@ export const EN = {
   'proj.neura.desc': 'A personal study and IT career platform with Neuro, its mascot. It organizes routine, goals, exams and tasks, and plans the study week inside free time slots, respecting time limits and deadlines. Invite-only accounts with per-user data isolation.',
   'proj.neura.nota': 'Invite-only · private code',
   'proj.destino.selo': 'Personal project',
-  'proj.destino.alt': 'Avengers: Doomsday fan site, with the countdown on iron plates',
+  'proj.destino.alt': 'Avengers: Doomsday fan site, with the green title and the countdown',
   'proj.destino.meta': 'Fan site / 2026',
   'proj.destino.desc': 'A fan site for the Brazilian release of Avengers: Doomsday, with a countdown, the dubbed and subtitled trailer, the cast, a spoiler-free watch list saved in the browser and the fan rules for the screening. Original look, no official photos.',
   'proj.destino.tec': 'HTML · CSS · JavaScript · localStorage · accessible tabs · Netlify',

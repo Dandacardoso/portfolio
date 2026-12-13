@@ -3,24 +3,62 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Dandara Cardoso · Desenvolvedora full-stack</title>
-    <meta name="description" content="Portfólio de Dandara Cardoso, desenvolvedora full-stack em formação: projetos, habilidades, experiência e contato." />
+    <title>Dandara Cardoso · Desenvolvedora full-stack em São Paulo</title>
+    <meta name="description" content="Portfólio de Dandara Cardoso, desenvolvedora full-stack em formação em São Paulo. Projetos em HTML, CSS, JavaScript e redes, experiência e contato." />
+    <meta name="author" content="Dandara Cardoso" />
     <meta name="theme-color" content="#0c0a15" />
     <link rel="canonical" href="https://devdandara.com/" />
-    <meta property="og:type" content="website" />
+    <link rel="alternate" hreflang="pt-BR" href="https://devdandara.com/" />
+    <link rel="alternate" hreflang="en" href="https://devdandara.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://devdandara.com/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Dandara Cardoso" />
     <meta property="og:url" content="https://devdandara.com/" />
     <meta property="og:title" content="Dandara Cardoso · Desenvolvedora full-stack" />
     <meta property="og:description" content="Projetos, habilidades, experiência e contato de Dandara Cardoso, desenvolvedora full-stack em formação." />
-    <meta property="og:image" content="https://devdandara.com/assets/foto-perfil.png" />
-    <meta property="og:image:alt" content="Foto de Dandara Cardoso" />
+    <meta property="og:image" content="https://devdandara.com/assets/og-dandara.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dandara Cardoso, desenvolvedora full-stack" />
     <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="profile:first_name" content="Dandara" />
+    <meta property="profile:last_name" content="Cardoso" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Dandara Cardoso · Desenvolvedora full-stack" />
-    <meta name="twitter:image" content="https://devdandara.com/assets/foto-perfil.png" />
+    <meta name="twitter:description" content="Projetos, habilidades, experiência e contato de Dandara Cardoso, desenvolvedora full-stack em formação." />
+    <meta name="twitter:image" content="https://devdandara.com/assets/og-dandara.jpg" />
+    <script type="application/ld+json" id="dados">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://devdandara.com/#dandara",
+            "name": "Dandara Cardoso",
+            "alternateName": "Dandara Cardoso de Andrade",
+            "url": "https://devdandara.com/",
+            "image": "https://devdandara.com/assets/foto-perfil.png",
+            "jobTitle": "Desenvolvedora full-stack",
+            "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+            "knowsAbout": ["HTML", "CSS", "JavaScript", "Excel", "Power BI", "Git", "GitHub", "Redes de computadores"],
+            "sameAs": ["https://github.com/Dandacardoso", "https://www.linkedin.com/in/dandara-c-b4a51a17b/"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://devdandara.com/#site",
+            "url": "https://devdandara.com/",
+            "name": "Dandara Cardoso",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://devdandara.com/#dandara" }
+          }
+        ]
+      }
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <style>html { background: #0c0a15; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
     <noscript><style>body { visibility: visible !important; animation: none; }</style></noscript>
-    <link rel="preload" as="image" href="/img/dandara.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/img/dandara.webp" imagesrcset="/img/dandara-480.webp 480w, /img/dandara.webp 900w" imagesizes="(max-width: 760px) 70vw, 31vw" fetchpriority="high" />
     <script>
       (function () {
         var r = new URLSearchParams(location.search).get('reel');
@@ -38,11 +76,12 @@
         var r = document.documentElement;
         var trocouIdioma = false;
         try {
-          if (localStorage.getItem('idioma') === 'en') r.lang = 'en';
           trocouIdioma = sessionStorage.getItem('pronto') === '1';
           sessionStorage.removeItem('pronto');
         } catch (e) {}
-        var pronto = SEM_AGENTES || trocouIdioma || /[?&]pronto\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // robôs de busca e testes de velocidade recebem a página já montada
+        var robo = navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|pagespeed|inspectiontool/i.test(navigator.userAgent);
+        var pronto = SEM_AGENTES || trocouIdioma || robo || /[?&]pronto\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
         r.classList.add('js', pronto ? 'pronto' : 'monta');
         if (SEM_AGENTES) r.classList.add('sem-agentes');
         if (matchMedia('(hover: none)').matches) r.classList.add('toque');

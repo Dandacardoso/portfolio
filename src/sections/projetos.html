@@ -1,0 +1,107 @@
+<section class="secao projetos" id="projetos" data-montagem="projetos" data-reforco="4">
+  <div class="secao__dentro">
+    <div class="secao__topo">
+      <div>
+        <span class="secao__rotulo" data-camada="texto" data-i18n="proj.rotulo">01 / Em destaque</span>
+        <h2 class="titulo-grot" data-camada="texto" data-ajusta="64,0"><span data-i18n="proj.titulo">Projetos</span><span class="pq">.</span></h2>
+      </div>
+      <a class="link-seta sel" href="https://github.com/Dandacardoso" target="_blank" rel="noopener" data-camada="texto"><span data-i18n="proj.github">Meu GitHub</span> <svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a>
+    </div>
+
+    <div class="projetos__barra">
+      <div class="abas filtro" role="group" aria-label="Filtrar projetos" data-i18n-aria="proj.filtrar" data-teste="1,0">
+        <button class="aba" type="button" data-filtro="todos" aria-pressed="true" data-camada="texto" data-i18n="proj.todos">Todos</button>
+        <button class="aba" type="button" data-filtro="academico" aria-pressed="false" data-camada="texto" data-i18n="proj.academico">Acadêmico</button>
+        <button class="aba" type="button" data-filtro="empresa" aria-pressed="false" data-camada="texto" data-i18n="proj.empresa">Para empresa</button>
+        <button class="aba" type="button" data-filtro="andamento" aria-pressed="false" data-camada="texto" data-i18n="proj.andamento">Em andamento</button>
+      </div>
+      <label class="busca">
+        <svg class="ico" aria-hidden="true"><use href="#u-busca"/></svg>
+        <span class="busca__rotulo" data-camada="texto" data-i18n="proj.buscar">Buscar</span>
+        <input class="busca__campo" type="search" placeholder="Nome ou tecnologia" data-i18n-placeholder="proj.buscaDica" autocomplete="off" data-camada="bloco" />
+      </label>
+    </div>
+
+    <ul class="projetos__grade" data-duplica>
+      <li class="projeto" data-tipo="academico" data-busca="hermes logística transportadora rastreamento orçamento noc rede vlan fortigate sd-wan pim unip">
+        <a class="projeto__capa" href="https://dandacardoso.github.io/hermes-logistica/" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/assets/projetos/hermes.webp" width="1600" height="1000" alt="Central de Operações da Hermes Logística, com o mapa das rotas e os eventos em tempo real" data-i18n-alt="proj.hermes.alt" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto" data-i18n="proj.hermes.selo">Projeto acadêmico</span>
+        </a>
+        <div class="projeto__pe" data-camada="bloco">
+          <strong class="projeto__num" data-camada="texto">01</strong>
+          <h3 class="projeto__nome" data-camada="texto">Hermes Logística</h3>
+          <span class="projeto__meta" data-camada="texto">PIM II · UNIP / 2026</span>
+        </div>
+        <p class="projeto__desc" data-camada="texto" data-i18n="proj.hermes.desc">Transportadora fictícia criada do zero pelo meu grupo: site institucional com rastreamento e orçamento online, Central de Operações no estilo NOC e o projeto de rede da empresa, que foi a minha parte.</p>
+        <p class="projeto__tec" data-camada="texto" data-i18n="proj.hermes.tec">HTML · CSS · JavaScript · SVG · Redes (VLANs, FortiGate, SD-WAN)</p>
+        <ul class="projeto__links">
+          <li><a class="sel" href="https://github.com/Dandacardoso/hermes-logistica" target="_blank" rel="noopener" data-camada="texto"><span data-i18n="proj.codigo">Código</span><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+          <li><a class="sel" href="https://dandacardoso.github.io/hermes-logistica/" target="_blank" rel="noopener" data-camada="texto"><span data-i18n="proj.central">Central de Operações</span><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        </ul>
+      </li>
+      <li class="projeto" data-tipo="empresa" data-busca="aicare apple iphone mac suporte empresa site 3d três idiomas">
+        <a class="projeto__capa" href="https://aicare.global" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><video src="/assets/projetos/aicare.mp4" poster="/assets/projetos/aicare.webp" width="1600" height="1000" muted loop playsinline preload="none" data-auto aria-label="Página inicial do site da aiCare trocando entre português, inglês e espanhol" data-i18n-aria="proj.aicare.alt"></video></span>
+          <span class="projeto__etiqueta" data-camada="texto" data-i18n="proj.aicare.selo">Projeto para empresa</span>
+        </a>
+        <div class="projeto__pe" data-camada="bloco">
+          <strong class="projeto__num" data-camada="texto">02</strong>
+          <h3 class="projeto__nome" data-camada="texto">aiCare</h3>
+          <span class="projeto__meta" data-camada="texto" data-i18n="proj.aicare.meta">Site institucional · PT, EN e ES</span>
+        </div>
+        <p class="projeto__desc" data-camada="texto" data-i18n="proj.aicare.desc">Site da aiCare, empresa de produtos e suporte Apple para pessoas e empresas. Vitrine da linha Apple, áreas separadas para Pessoa Física e Empresa, versões em português, inglês e espanhol, animações em 3D de iPhone e notebook e página de acesso para equipe e clientes.</p>
+        <p class="projeto__tec" data-camada="texto" data-i18n="proj.aicare.tec">HTML · CSS · JavaScript · animações em CSS e JS · três idiomas</p>
+        <ul class="projeto__links">
+          <li><a class="sel" href="https://aicare.global" target="_blank" rel="noopener" data-camada="texto"><span data-i18n="proj.verSite">Ver site</span><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        </ul>
+      </li>
+      <li class="projeto" data-tipo="andamento" data-busca="neura neuro estudos carreira ti plataforma next react typescript tailwind supabase vercel vitest">
+        <a class="projeto__capa" href="https://neura-umber-theta.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/assets/projetos/neura.webp" width="1600" height="1000" alt="Neuro, o mascote da NEURA, em várias expressões" data-i18n-alt="proj.neura.alt" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta projeto__etiqueta--viva" data-camada="texto" data-i18n="proj.neura.selo">Em andamento</span>
+        </a>
+        <div class="projeto__pe" data-camada="bloco">
+          <strong class="projeto__num" data-camada="texto">03</strong>
+          <h3 class="projeto__nome" data-camada="texto">NEURA</h3>
+          <span class="projeto__meta" data-camada="texto" data-i18n="proj.neura.meta">Plataforma web / 2026</span>
+        </div>
+        <p class="projeto__desc" data-camada="texto" data-i18n="proj.neura.desc">Plataforma pessoal de estudos e carreira em TI, com o mascote Neuro. Organiza rotina, metas, provas e atividades e monta a semana de estudos nas janelas livres, respeitando limites de tempo e prazos. Contas só por convite e dados isolados por pessoa.</p>
+        <p class="projeto__tec" data-camada="texto">Next.js · React · TypeScript · Tailwind CSS · Supabase (PostgreSQL) · Vercel · Vitest</p>
+        <ul class="projeto__links">
+          <li><a class="sel" href="https://neura-umber-theta.vercel.app" target="_blank" rel="noopener" data-camada="texto"><span data-i18n="proj.verProjeto">Ver projeto</span><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+          <li class="projeto__nota" data-camada="texto" data-i18n="proj.neura.nota">Acesso por convite · código privado</li>
+        </ul>
+      </li>
+    </ul>
+    <p class="projetos__vazio" hidden><span data-i18n="proj.vazio">Nenhum projeto com esse nome.</span> <button type="button" class="projetos__limpa" data-i18n="proj.limpar">Limpar a busca</button></p>
+  </div>
+
+  <div class="secao__dentro estudos" data-montagem="estudos">
+    <div class="estudos__topo">
+      <p class="estudos__titulo"><span data-camada="texto" data-i18n="estudos.rotulo">Projetos de estudo</span><strong data-camada="texto" data-i18n="estudos.titulo">Onde tudo começou.</strong></p>
+    </div>
+    <ul class="estudos__grade" data-duplica>
+      <li><a class="estudo sel" href="https://github.com/Dandacardoso/Projeto-DoaF-cil" target="_blank" rel="noopener">
+        <strong data-camada="texto">DoaFácil</strong>
+        <span data-camada="texto" data-i18n="estudos.doafacil">Landing page para uma ONG, pensada para facilitar doações</span>
+        <span class="estudo__gh" data-camada="texto"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg>GitHub</span>
+      </a></li>
+      <li><a class="estudo sel" href="https://github.com/Dandacardoso/Projeto-Login" target="_blank" rel="noopener">
+        <strong data-camada="texto" data-i18n="estudos.loginNome">Login criativo</strong>
+        <span data-camada="texto" data-i18n="estudos.login">Tela de login criativa com HTML e CSS</span>
+        <span class="estudo__gh" data-camada="texto"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg>GitHub</span>
+      </a></li>
+      <li><a class="estudo sel" href="https://github.com/Dandacardoso/Projeto-Landing-Page" target="_blank" rel="noopener">
+        <strong data-camada="texto">Landing Page DNC</strong>
+        <span data-camada="texto" data-i18n="estudos.dnc">Primeira landing page, do módulo básico da Escola DNC</span>
+        <span class="estudo__gh" data-camada="texto"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg>GitHub</span>
+      </a></li>
+      <li><a class="estudo sel" href="https://github.com/Dandacardoso/RID158358_Desafio01" target="_blank" rel="noopener">
+        <strong data-camada="texto" data-i18n="estudos.desafioNome">Desafio 01</strong>
+        <span data-camada="texto" data-i18n="estudos.desafio">Landing page com interações em JavaScript</span>
+        <span class="estudo__gh" data-camada="texto"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg>GitHub</span>
+      </a></li>
+    </ul>
+  </div>
+</section>

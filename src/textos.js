@@ -79,6 +79,11 @@ export const EN = {
   'proj.destino.meta': 'Fan site / 2026',
   'proj.destino.desc': 'A fan site for the Brazilian release of Avengers: Doomsday, with a countdown, the dubbed and subtitled trailer, the cast, a spoiler-free watch list saved in the browser and the fan rules for the screening. Original look, no official photos.',
   'proj.destino.tec': 'HTML · CSS · JavaScript · localStorage · accessible tabs · Netlify',
+  'proj.apotecaria.selo': 'Personal project',
+  'proj.apotecaria.alt': 'The Apothecary Diaries fan site, with the title over the district street full of red lanterns',
+  'proj.apotecaria.meta': 'Fan site / 2026',
+  'proj.apotecaria.desc': 'A fan site for the anime that opens with lattice doors onto the district street. The street gains depth as the mouse moves, leaves fall, and at the end of the page dusk sets in and the lanterns light up. It has the upcoming episode dates, the opening, photos sliding with the scroll, the characters on hanging scrolls that unroll, an herb guide and a quiz.',
+  'proj.apotecaria.tec': 'HTML · CSS · JavaScript · WebGL · Canvas · GSAP · Vercel',
 
   'estudos.rotulo': 'Study projects',
   'estudos.titulo': 'Where it all started.',
